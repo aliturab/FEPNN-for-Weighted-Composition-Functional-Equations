@@ -1,4 +1,4 @@
-FEPNN for Weighted-Composition Functional Equations
+ ## FEPNN for Weighted-Composition Functional Equations
 
 FEPNN uses a neural network to find approximate solutions to functional
 equations on $[0,1]$. Each approximate solution satisfies both endpoint
