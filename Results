@@ -1,0 +1,40 @@
+
+
+### Figure 1. Error Bounds for Three Test Problems
+
+
+
+This figure shows how the error bounds change with the network
+width $J$ for three different functional equations.
+
+- **Panel (a)** shows the problem with slow Picard convergence.
+- **Panel (b)** shows the problem with positive and negative weights.
+- **Panel (c)** shows the problem with trigonometric weights.
+
+The green curves show the uniform error bounds, while the orange
+curves show the bounds on the Lipschitz seminorm of the error.
+The shaded regions cover the lower and upper bounds across three
+different shifts.
+
+The upper error bounds decrease as the network width increases
+in panels (a) and (c). In panel (b), the smallest upper bounds
+occur at $J=32$.
+
+### Figure 2. Solution of the Behavioral Model
+
+
+
+This figure shows how the initial preference affects the
+probability of choosing outcome 1.
+
+- **Panel (a)** compares the reference solution with the stopping
+  rule over the interval $[0,1]$.
+- **Panel (b)** shows the difference between these two curves
+  near the midpoint $x=0.5$.
+
+The two curves are very close over most of the interval.
+Their difference is positive just before the midpoint and
+negative just after it.
+
+The largest absolute difference on the plotted grid is
+approximately $0.033222$.
