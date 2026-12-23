@@ -43,9 +43,7 @@ for each measure.
 | Tolerance | Median Run Time | Maximum Online Error Bound | Maximum Sampled Discrepancy |
 |---|---|---|---|
 | $10^{-6}$ | FEPNN | FEPNN | FEPNN |
-| $10^{-7}$ | FEPNN | Nested grid Picard | Recursive Picard |
-| $10^{-8}$ | FEPNN | FEPNN | Recursive Picard |
-| $10^{-9}$ | FEPNN | FEPNN | Recursive Picard |
+
 
 ### Main Findings
 
