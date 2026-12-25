@@ -1,0 +1,9 @@
+Solver,1e-06,1e-07,1e-08,1e-09
+FEPNN,0.085342,0.10312,0.13810,0.15182
+Polynomial Picard,0.093922,0.11808,0.17772,0.21025
+Direct polynomial collocation,0.091814,0.11095,0.16492,0.18766
+Recursive Picard,1.3698,9.3440,70.958,1125.6
+Grid Picard,2.4236,5.3132,16.695,58.201
+Nested grid Picard,4.2506,11.484,22.264,69.521
+Grid Anderson,4.2140,8.2192,23.825,82.140
+Sparse linear collocation,4.7527,13.355,47.365,236.05
